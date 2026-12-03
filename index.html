@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Protótipo de uma nova página inicial para o Instituto Federal da Bahia.">
+  <title>IFBA — Instituto Federal da Bahia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="utility"><div class="container utility-inner"><span>Ministério da Educação</span><div><a href="https://portal.ifba.edu.br/acessibilidade">Acessibilidade</a><button id="contrast" type="button" aria-pressed="false">Alto contraste</button></div></div></div>
+  <header class="header"><div class="container header-main"><a class="brand" href="#inicio" aria-label="IFBA, página inicial"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><strong>IFBA</strong><small>Instituto Federal<br>da Bahia</small></span></a><form class="search" action="https://portal.ifba.edu.br/@@busca" role="search"><label class="sr-only" for="busca">Buscar no portal</label><input type="search" id="busca" name="SearchableText" placeholder="O que você procura?" required><button type="submit">Buscar</button></form><button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button></div><nav class="navigation" id="navigation" aria-label="Navegação principal"><div class="container nav-inner"><a href="https://portal.ifba.edu.br/acesso-a-informacao/institucional/">O IFBA</a><a href="#cursos">Cursos</a><a href="https://portal.ifba.edu.br/menu-de-apoio/processos-seletivos">Processos seletivos</a><a href="https://portal.ifba.edu.br/campi/escolhacampus/">Campi</a><a href="https://portal.ifba.edu.br/prpgi">Pesquisa e inovação</a><a href="https://portal.ifba.edu.br/proex">Extensão</a><a href="https://portal.ifba.edu.br/acessoainformacao/transparenciaifba">Transparência</a></div></nav></header>
+  <main id="conteudo" tabindex="-1"><div id="inicio" class="container">
+    <section class="quick-section" aria-labelledby="quick-title"><div class="section-heading"><div><p class="eyebrow">Encontre mais rápido</p><h2 id="quick-title">Acesso rápido</h2></div><p>Serviços e informações para a comunidade IFBA.</p></div><div class="quick-grid"><a href="https://suap.ifba.edu.br/"><img src="assets/suap.png" alt="" width="56" height="56"><span><strong>SUAP</strong><small>Área acadêmica e administrativa</small></span></a><a href="https://portal.ifba.edu.br/menu-de-apoio/processos-seletivos"><span class="quick-symbol" aria-hidden="true">✦</span><span><strong>Processos seletivos</strong><small>Formas de ingressar no IFBA</small></span></a><a href="#cursos"><span class="quick-symbol" aria-hidden="true">✦</span><span><strong>Cursos</strong><small>Conheça as modalidades</small></span></a><a href="https://portal.ifba.edu.br/campi/escolhacampus/"><span class="quick-symbol" aria-hidden="true">⌖</span><span><strong>Campi</strong><small>Encontre uma unidade</small></span></a><a href="#servicos"><span class="quick-symbol" aria-hidden="true">☰</span><span><strong>Serviços e sistemas</strong><small>Acesse os serviços do IFBA</small></span></a><a href="https://portal.ifba.edu.br/prodin/biblioteca-online/sib"><img src="assets/sistema-integrado-de-bibliotecas.png" alt="" width="56" height="56"><span><strong>Bibliotecas</strong><small>Consulte nossos serviços</small></span></a><a href="https://ava.ifba.edu.br/login/index.php"><img src="assets/moodle.png" alt="" width="56" height="56"><span><strong>Ambiente virtual</strong><small>Acesse o Moodle</small></span></a></div></section>
+    <section class="announcements" aria-label="Avisos em destaque" aria-roledescription="carrossel">
+      <div class="banner-list" id="banner-list">
+        <a href="https://portal.ifba.edu.br/banner/banner-home/resultado-preliminar-divulgado/view"><img src="assets/bc65a6e7-a9a7-416a-8834-c3a22d62bb42.png" alt="Resultado preliminar divulgado" loading="lazy"></a>
+        <a href="https://portal.ifba.edu.br/dgcom/imagens/submissao-de-trabalhos-e-inscricoes-abertas-clique-aqui/view"><img src="assets/7eb570e8-5445-40d1-9550-8ccb26243232.png" alt="Submissão de trabalhos e inscrições abertas" loading="lazy"></a>
+        <a href="https://portal.ifba.edu.br/dgp/avaliacao-de-desempenho/avaliacao-de-desempenho/view"><img src="assets/6b60c9e0-131f-41c0-880a-e270e1563249.png" alt="Avaliação de desempenho dos técnicos administrativos em educação, ciclo anual 2026" loading="lazy"></a>
+        <a href="https://portal.ifba.edu.br/banner/censo-ifba-2026/view"><img src="assets/8ac7e843-f6a4-4ee9-9c4c-67b291f2f962.jpeg" alt="Censo IFBA 2026" loading="lazy"></a>
+      </div>
+      <div class="banner-controls" hidden><button type="button" id="banner-prev" aria-label="Aviso anterior"><span aria-hidden="true">‹</span></button><div class="banner-dots" role="group" aria-label="Selecionar aviso"></div><button type="button" id="banner-next" aria-label="Próximo aviso"><span aria-hidden="true">›</span></button><span id="banner-status" class="sr-only" aria-live="polite"></span></div>
+    </section>
+    <section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow">Educação pública, gratuita e de qualidade</p><h1 id="hero-title">Conhecimento que transforma a Bahia.</h1><p>Ensino, pesquisa e extensão para construir oportunidades e transformar realidades.</p><div class="hero-actions"><a class="button primary" href="#cursos">Conheça nossos cursos</a><a class="button outline" href="https://portal.ifba.edu.br/campi/escolhacampus/">Encontre um campus</a></div></div><div class="hero-image"><img src="assets/reitoria.jpg" alt="" fetchpriority="high"></div></section>
+    <section class="news-section" aria-labelledby="news-title"><div class="section-heading"><div><p class="eyebrow">Acontece no IFBA</p><h2 id="news-title">Notícias e destaques</h2></div><a class="text-link" href="https://portal.ifba.edu.br/noticias-pagina-principal">Todas as notícias</a></div><div class="news-grid"><article class="news-card"><img src="assets/f59948fd-1b5f-4823-8a3f-2d0d897f8e16.png" alt="" loading="lazy"><div><p class="tag">Extensão</p><h3><a href="https://portal.ifba.edu.br/noticias/2026/jifba-joindaf-2026-abertura-dos-jogos-integradores-reune-mais-de-800-pessoas-em-paulo-afonso">JIFBA.JOINDAF 2026: abertura dos Jogos Integradores reúne mais de 800 pessoas em Paulo Afonso</a></h3></div></article><article class="news-card"><img src="assets/68bf54aa-b3fd-4eba-9c81-6c6e3f0b75f2.png" alt="" loading="lazy"><div><p class="tag">Pesquisa</p><h3><a href="https://portal.ifba.edu.br/noticias/2026/congresso-de-pesquisa-do-ifba-reune-1-130-participantes-e-destaca-mulheres-na-producao-cientifica">Congresso de Pesquisa do IFBA reúne 1.130 participantes e destaca mulheres na produção científica</a></h3></div></article><article class="news-card"><img src="assets/d5e6b69b-478c-44b4-8b1e-60b8c3efc530.png" alt="" loading="lazy"><div><p class="tag">Extensão</p><h3><a href="https://portal.ifba.edu.br/noticias/2026/ifba-participa-do-coloquio-internacional-dinamicas-territoriais-em-economia-solidaria-2013-brasil-franca">IFBA participa de colóquio internacional sobre economia solidária</a></h3></div></article></div><p class="snapshot">Conteúdo reproduzido da página de referência. Consulte o portal oficial para notícias atualizadas.</p></section>
+    <section class="study" id="cursos" aria-labelledby="courses-title"><div><p class="eyebrow">Estude no IFBA</p><h2 id="courses-title">Um caminho para cada sonho.</h2><p>Conheça as possibilidades de formação e descubra como fazer parte do Instituto.</p><a class="button primary" href="https://portal.ifba.edu.br/menu-de-apoio/processos-seletivos">Ver processos seletivos</a></div><div class="course-links"><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/superior/licenciatura"><strong>Licenciaturas</strong><span>Conheça os cursos de licenciatura</span></a><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/curso-tecnico/tecnicos-integrados---"><svg class="course-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H12v15H5.5A2.5 2.5 0 0 0 3 21z"/><path d="M21 6.5A2.5 2.5 0 0 0 18.5 4H12v15h6.5A2.5 2.5 0 0 1 21 21z"/></svg><strong>Cursos técnicos</strong><span>Formação técnica de nível médio</span></a><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/superior/bacharelado"><svg class="course-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5-10-5Z"/><path d="M6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg><strong>Bacharelados</strong><span>Conheça os cursos de bacharelado</span></a><a href="https://portal.ifba.edu.br/prpgi/cursos/mestrados/"><svg class="course-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4M11 8v6M8 11h6"/></svg><strong>Mestrados</strong><span>Conheça os cursos de mestrado</span></a><a href="https://portal.ifba.edu.br/proex"><svg class="course-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M6 19v-1a6 6 0 0 1 12 0v1M4 10a2.5 2.5 0 0 0 0 5M20 10a2.5 2.5 0 0 1 0 5"/></svg><strong>Extensão</strong><span>Conhecimento e diálogo com a sociedade</span></a></div></section>
+<section class="features" aria-labelledby="features-title"><div class="section-heading"><div><p class="eyebrow">Vida institucional</p><h2 id="features-title">Reitoria e campi em foco</h2></div></div><div class="feature-grid"><article><img src="assets/reitoria.jpg" alt="" loading="lazy"><div><p class="tag">Acontece na Reitoria</p><h3>Posse de novos servidores</h3><a href="https://portal.ifba.edu.br/banner/banner-capa/acontece-na-reitoria-e-campus-em-foco/acontece-na-reitoria">Confira as notícias da Reitoria</a></div></article><article><img src="assets/campus-em-foco.jpg" alt="" loading="lazy"><div><p class="tag">Campus em foco</p><h3>Pelo segundo ano consecutivo, IFBA é destaque na final global da Huawei ICT Competition, na China</h3><a href="https://portal.ifba.edu.br/banner/banner-capa/acontece-na-reitoria-e-campus-em-foco/campus-em-foco/pelo-segundo-ano-consecutivo-ifba-e-destaque-na-final-global-da-huawei-ict-competition-na-china-1">Leia sobre o destaque do IFBA</a></div></article></div></section>
+<section class="directory" aria-labelledby="directory-title"><div class="section-heading"><div><p class="eyebrow">Explore o portal</p><h2 id="directory-title">Todos os conteúdos</h2></div></div><p>Links organizados a partir da página original salva. Alguns destinos e informações podem ter mudado.</p><div class="directory-grid">
+<details><summary>Notícias <span>13 links</span></summary><ul>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/jifba-joindaf-2026-abertura-dos-jogos-integradores-reune-mais-de-800-pessoas-em-paulo-afonso">JIFBA.JOINDAF 2026: Abertura dos Jogos Integradores reúne mais de 800 pessoas em Paulo Afonso</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/congresso-de-pesquisa-do-ifba-reune-1-130-participantes-e-destaca-mulheres-na-producao-cientifica">Congresso de Pesquisa do IFBA reúne 1.130 participantes e destaca mulheres na produção científica</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/ifba-participa-do-coloquio-internacional-dinamicas-territoriais-em-economia-solidaria-2013-brasil-franca">IFBA participa do Colóquio Internacional Dinâmicas Territoriais em Economia Solidária – Brasil-França</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/campus-vitoria-da-conquista-celebra-32-anos-e-20-anos-do-curso-de-engenharia-eletrica">Campus Vitória da Conquista celebra 32 anos e 20 anos do curso de Engenharia Elétrica</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/campus-salvador-realiza-entrega-de-certificados-das-primeiras-turmas-do-formatec-sus">Campus Salvador realiza entrega de certificados das primeiras turmas do Formatec-SUS</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/curso-de-engenharia-eletrica-do-ifba-vitoria-da-conquista-celebra-20-anos-de-historia-e-transformacao-de-vidas">Curso de Engenharia Elétrica do IFBA Vitória da Conquista celebra 20 anos de história e transformação de vidas</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/campus-salvador-amplia-oportunidades-de-parcerias-e-investimentos-em-pesquisa-e-inovacao-tecnologica-1">Campus Salvador amplia oportunidades de parcerias e investimentos em pesquisa e inovação tecnológica</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/letras-pretas-reune-escritores-negros-e-incentiva-a-escrita-em-salvador">Letras Pretas reúne escritores negros e incentiva a escrita em Salvador</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/congresso-de-pesquisa-do-ifba-recebeu-347-trabalhos-mais-da-metade-liderados-por-mulheres">Congresso de Pesquisa do IFBA recebeu 347 trabalhos, mais da metade liderados por mulheres</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/campus-jacobina-completa-16-anos-de-historia-em-dezembro">Campus Jacobina completa 16 anos de história em dezembro</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/v-congresso-de-pesquisa-e-extensao-do-campus-salvador-se-destaca-pela-amplitude-tematica-dos-projetos">V Congresso de Pesquisa e Extensão do Campus Salvador se destaca pela amplitude temática dos projetos</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias/2026/campus-salvador-e-mpt-certificam-estudantes-em-curso-de-ingles-basico-voltado-ao-turismo-e-a-hospitalidade">Campus Salvador e MPT certificam estudantes em curso de Inglês Básico voltado ao turismo e à hospitalidade</a></li>
+<li><a href="https://portal.ifba.edu.br/noticias-pagina-principal">Mais notícias</a></li>
+</ul></details>
+<details><summary>Notas e comunicados <span>5 links</span></summary><ul>
+<li><a href="https://portal.ifba.edu.br/notas/2026/nota-publica-prorrogacao-da-validade-do-edital-ifba-no-02-2024-2013-selecao-de-bolsistas-de-apoio-escolar">Nota pública - Prorrogação da validade do Edital IFBA nº 02/2024 – Seleção de bolsistas de apoio escolar</a></li>
+<li><a href="https://portal.ifba.edu.br/notas/2026/nota-publica-a-comunidade-ifba-2013-jifba-joindaf-2026">Nota pública à Comunidade IFBA – JIFBA/JOINDAF 2026</a></li>
+<li><a href="https://portal.ifba.edu.br/portoseguro/noticias-2/2026/nota-a-comunidade">NOTA À COMUNIDADE</a></li>
+<li><a href="https://portal.ifba.edu.br/notas/2026/nota-publica-2013-fatos-ocorridos-no-campus-porto-seguro">NOTA PÚBLICA – Fatos ocorridos no Campus Porto Seguro</a></li>
+<li><a href="https://portal.ifba.edu.br/notas/2026/nota-de-esclarecimento-sobre-os-pagamentos-do-programa-pe-de-meia">Nota de esclarecimento sobre os pagamentos do programa Pé-de-Meia</a></li>
+</ul></details>
+<details><summary>Cursos e ingresso <span>20 links</span></summary><ul>
+<li><a href="https://portal.ifba.edu.br/menu-de-apoio/processos-seletivos">Processos seletivos</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/curso-tecnico/tecnicos-integrados---">Cursos Técnicos Integrados</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/curso-tecnico/tecnicos-integrados-proeja---">Cursos Técnicos Integrados EJA</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/curso-tecnico/tecnicos-subsequentes---">Cursos Técnicos Subsequentes</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/curso-tecnico/tecnicos-concomitantes---">Cursos Técnicos Concomitantes</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/superior/bacharelado">Cursos Superiores de Bacharelado</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/superior/tecnologia-tecnologo">Cursos Superiores Tecnológicos</a></li>
+<li><a href="https://portal.ifba.edu.br/ead/uab">Cursos Superiores EAD</a></li>
+<li><a href="https://portal.ifba.edu.br/prpgi/cursos/especializacoes/">Cursos de Pós-graduação Especialização Lato Sensu</a></li>
+<li><a href="https://portal.ifba.edu.br/prpgi/cursos/mestrados/">Cursos de Pós-graduação Mestrado</a></li>
+<li><a href="https://portal.ifba.edu.br/prpgi/cursos/doutorados/">Cursos de Pós-graduação Doutorado</a></li>
+<li><a href="https://portal.ifba.edu.br/proen/certificacao_ensino_medio/enem-encceja">Certificação ENEM e ENCCEJA</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/seja-nosso-aluno">Seja nosso aluno</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/tipos-de-cursos">Tipos de cursos</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/nossos-cursos">Nossos cursos</a></li>
+<li><a href="https://portal.ifba.edu.br/ead">Ensino a distância</a></li>
+<li><a href="https://portal.ifba.edu.br/ingresso2026">Ingresso 2026</a></li>
+<li><a href="https://portal.ifba.edu.br/proen/certificacao/enem-encceja">Certificação ENCCEJA/ENEM</a></li>
+<li><a href="https://portal.ifba.edu.br/sisu/">SISU</a></li>
+<li><a href="https://portal.ifba.edu.br/ensino/perguntas-frequentes">Perguntas Frequentes</a></li>
+</ul></details>
+<details id="servicos"><summary>Sistemas e serviços <span>18 links</span></summary><ul>
+<li><a href="https://biblioteca.ifba.edu.br/">Biblioteca</a></li>
+<li><a href="https://suap.ifba.edu.br/accounts/login/?next=/">SUAP</a></li>
+<li><a href="https://sei.ifba.edu.br/sip/login.php?sigla_orgao_sistema=IFBA&amp;sigla_sistema=SEI">SEI</a></li>
+<li><a href="https://sei.ifba.edu.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&amp;acao_origem_externa=protocolo_pesquisar&amp;id_orgao_acesso_externo=0">SEI - Pesquisa Pública</a></li>
+<li><a href="https://webmailzimbra.ifba.edu.br/">Webmail Zimbra</a></li>
+<li><a href="https://sso.gestaodeacesso.planejamento.gov.br/cassso/login">SICAD</a></li>
+<li><a href="https://sigaedu.ifba.edu.br:8181/sigaept-edu-web-v1/pages/inicio.jsf">SIGA</a></li>
+<li><a href="http://sisproc.ifba.edu.br/">SISPROC</a></li>
+<li><a href="https://siads.fazenda.gov.br/siadsweb/private/default">SIADS</a></li>
+<li><a href="http://www.siapenet.gov.br/Portal/Servico/Apresentacao.asp">SIAPENET</a></li>
+<li><a href="https://suap.ifba.edu.br/">SUAP</a></li>
+<li><a href="https://sei.ifba.edu.br/">SEI</a></li>
+<li><a href="https://sei.ifba.edu.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&amp;acao_origem_externa=protocolo_pesquisar&amp;id_orgao_acesso_externo=0">Pesquisa pública SEI</a></li>
+<li><a href="https://portal.ifba.edu.br/prpgi/editora">Editora IFBA</a></li>
+<li><a href="https://ava.ifba.edu.br/login/index.php">Moodle</a></li>
+<li><a href="https://asetore.ifba.edu.br/jspui/">Repositório institucional</a></li>
+<li><a href="https://suap.ifba.edu.br/">SUAP</a></li>
+<li><a href="https://sei.ifba.edu.br/pesquisa_publica">SEI - Pesquisa Pública</a></li>
+</ul></details>
+<details><summary>Documentos institucionais <span>10 links</span></summary><ul>
+<li><a href="https://portal.ifba.edu.br/institucional/documento/documentos-institucionais/servidores">Servidores</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-institucional/docs">Documentos</a></li>
+<li><a href="https://portal.ifba.edu.br/acessoainformacao/CartadeServio.pdf">Carta de Serviços ao Cidadão</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/docs">Documentos institucionais</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/documento/documentos-institucionais/estatuto-do-ifba.pdf">Estatuto do IFBA</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional2/consup/regimento-geral-ifba-retificado-24-jan-2022.pdf">Regimento Geral do IFBA</a></li>
+<li><a href="https://portal.ifba.edu.br/proen/PPIIFBA.pdf">Projeto Pedagógico Institucional do IFBA</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-de-apoio/paginas-menu-de-apoio/acesso-rapido/pdi-2020-2024/pdi_ifba2020-2024_web.pdf">Plano de Desenvolvimento Institucional do IFBA</a></li>
+<li><a href="https://portal.ifba.edu.br/prodin/a-prodin/pmi/planos-de-metas-institucional/PMI_2024_para_publicao4339db9d7d554dd5a874b208c519c7e2.pdf">Plano de Metas Institucional do IFBA</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/plano-de-dados-abertos/plano-de-dados-abertos-ifba-2021-2022.pdf">Plano de Dados Abertos do IFBA</a></li>
+</ul></details>
+<details><summary>Acesso à informação <span>23 links</span></summary><ul>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/institucional/">O Instituto</a></li>
+<li><a href="https://portal.ifba.edu.br/acessoainformacao/institucional/">Institucional</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/acoes-e-programas/">Ações e programas</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao-1/participacao-social/">Participação Social</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/auditoria">Auditorias</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/convenios-e-transferencias">Convênios e Transferências</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/receitas-e-despesas/receitas">Receitas e Despesas</a></li>
+<li><a href="https://portal.ifba.edu.br/acessoainformacao/licitacoes-e-contratos/">Licitações e contratos</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-de-apoio/acesso-a-informacao">Serviço de Informação ao Cidadão - SIC</a></li>
+<li><a href="https://portal.ifba.edu.br/acessoinformacao/perguntas-frequentes">Perguntas Frequentes</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/plano-de-dados-abertos-1">Dados Abertos</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/informacoes-classificadas/">Informações classificadas</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-de-apoio/acesso-a-informacao">Acesso à informação</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-a-informacao/transparenciaifba/">Transparência e Prestação de Contas</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-de-apoio/ouvidoria">Ouvidoria</a></li>
+<li><a href="https://portal.ifba.edu.br/acessoainformacao/plano-de-integridade">Integridade</a></li>
+<li><a href="https://portal.ifba.edu.br/acessoainformacao/transparenciaifba">Transparência</a></li>
+<li><a href="https://portal.ifba.edu.br/proap/transparencia/licitacoes-e-contratos">Licitações e contratos</a></li>
+<li><a href="https://portal.ifba.edu.br/acessoainformacao/plano-de-dados-abertos-1">Dados abertos</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-de-apoio/ouvidoria/ouvidoria">Ouvidoria</a></li>
+<li><a href="https://portal.ifba.edu.br/acessoinformacao/duvidas-frequentes">Dúvidas frequentes</a></li>
+<li><a href="https://portal.ifba.edu.br/proap/licitacoes">Licitações e contratos</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-de-apoio/paginas-menu-de-apoio/transparencia-ifba">Transparência IFBA</a></li>
+</ul></details>
+<details><summary>Reitoria e gestão <span>24 links</span></summary><ul>
+<li><a href="https://portal.ifba.edu.br/dgcom">Área de imprensa</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/reitoria/">Reitoria</a></li>
+<li><a href="https://portal.ifba.edu.br/proap">Administração</a></li>
+<li><a href="https://portal.ifba.edu.br/prodin">Desenvolvimento Institucional</a></li>
+<li><a href="https://portal.ifba.edu.br/dgp">Gestão de Pessoas</a></li>
+<li><a href="http://portal.ifba.edu.br/dgti">Tecnologia da Informação</a></li>
+<li><a href="https://portal.ifba.edu.br/dgcom">Comunicação</a></li>
+<li><a href="https://portal.ifba.edu.br/dpaae">Políticas Afirmativas e Assuntos Estudantis</a></li>
+<li><a href="https://portal.ifba.edu.br/dpaae/assistencia-estudantil">Assistência Estudantil</a></li>
+<li><a href="https://portal.ifba.edu.br/agenda-da-reitora/">Agenda da reitora</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/cerimonial-1">Cerimonial</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/pro-reitorias">Pró-reitorias</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/diretorias-sistemicas">Diretorias sistêmicas</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/gabinete">Gabinete</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/orgaos-de-assessoramento">Órgãos de assessoramento</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-reitoria/procuradoria-1">Procuradoria</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/governanca">Governança</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-reitoria/comissaodeetica">Comissão de ética</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/atendimento-ao-publico">Atendimento ao público</a></li>
+<li><a href="https://portal.ifba.edu.br/reitoria/fale-conosco/formulario/">Fale conosco</a></li>
+<li><a href="https://portal.ifba.edu.br/dgcom/imagens/submissao-de-trabalhos-e-inscricoes-abertas-clique-aqui/view">Submissão de trabalhos e inscrições abertas. Clique aqui!</a></li>
+<li><a href="https://portal.ifba.edu.br/dgp/avaliacao-de-desempenho/avaliacao-de-desempenho/view">Avaliação de Desempenho</a></li>
+<li><a href="https://portal.ifba.edu.br/prodin/biblioteca-online/sib">Sistema Integrado de Bibliotecas</a></li>
+<li><a href="https://portal.ifba.edu.br/prodin/assessoria-internacional/arinter">Assessoria internacional</a></li>
+</ul></details>
+<details><summary>Campi <span>7 links</span></summary><ul>
+<li><a href="https://portal.ifba.edu.br/contatoifba">Contato dos Campi</a></li>
+<li><a href="https://portal.ifba.edu.br/campi/escolha-o-campus">Campus</a></li>
+<li><a href="https://portal.ifba.edu.br/contatoifba">Contatos</a></li>
+<li><a href="https://portal.ifba.edu.br/campi/imagem-campi">Campi no portal</a></li>
+<li><a href="https://portal.ifba.edu.br/contatoifba">Ramais dos campi</a></li>
+<li><a href="https://portal.ifba.edu.br/campi/escolha-o-campus">Escolha o campus</a></li>
+<li><a href="https://portal.ifba.edu.br/campi/contatos-campi">Diretores dos campi</a></li>
+</ul></details>
+<details><summary>Redes sociais <span>7 links</span></summary><ul>
+<li><a href="https://twitter.com/ifbaoficial">Twitter</a></li>
+<li><a href="http://facebook.com/InstitutoFederaldaBahia">Facebook</a></li>
+<li><a href="http://youtube.com//channel/UCyCPdBXqatYjrOhqY0k3sMQ">YouTube</a></li>
+<li><a href="http://instagram.com/ifbaoficial">Instagram</a></li>
+<li><a href="https://www.facebook.com/InstitutoFederaldaBahia">Facebook</a></li>
+<li><a href="https://www.instagram.com/ifbaoficial/">Instagram</a></li>
+<li><a href="https://www.youtube.com/channel/UCyCPdBXqatYjrOhqY0k3sMQ">Youtube</a></li>
+</ul></details>
+<details><summary>Órgãos parceiros <span>9 links</span></summary><ul>
+<li><a href="https://www.gov.br/mec/pt-br">Ministério da Educação</a></li>
+<li><a href="https://www.gov.br/cnpq/pt-br">CNPq</a></li>
+<li><a href="https://www.gov.br/capes/pt-br">CAPES</a></li>
+<li><a href="http://www.fapesb.ba.gov.br/">FAPESB</a></li>
+<li><a href="https://www.gov.br/inmetro/pt-br">Inmetro</a></li>
+<li><a href="http://www.secti.ba.gov.br/modules/conteudo/conteudo.php?conteudo=43">Concitec</a></li>
+<li><a href="https://embrapii.org.br/">Embrapii</a></li>
+<li><a href="https://portal.conif.org.br/br/">Conif</a></li>
+<li><a href="http://sinasefeifba.org.br/">Sinasefe</a></li>
+</ul></details>
+<details><summary>Institucional e demais links <span>36 links</span></summary><ul>
+<li><a href="https://portal.ifba.edu.br/#SearchableText">Ir para a busca 3</a></li>
+<li><a href="https://portal.ifba.edu.br/acessibilidade">Acessibilidade</a></li>
+<li><a href="https://portal.ifba.edu.br/mapadosite">Mapa do site</a></li>
+<li><a href="http://brasil.gov.br/">Portal do Governo Brasileiro</a></li>
+<li><a href="https://mail.google.com/a/ifba.edu.br">E-mail institucional Google</a></li>
+<li><a href="https://portal.ifba.edu.br/">Página Inicial</a></li>
+<li><a href="https://portal.ifba.edu.br/">instituto federal da Bahia</a></li>
+<li><a href="https://portal.ifba.edu.br/proen">Ensino</a></li>
+<li><a href="https://portal.ifba.edu.br/prpgi">Pesquisa e Inovação</a></li>
+<li><a href="https://portal.ifba.edu.br/proex">Extensão</a></li>
+<li><a href="https://portal.ifba.edu.br/polodeinovacaosalvador/">Polo de Inovação Embrapii</a></li>
+<li><a href="https://portal.ifba.edu.br/arinter">Assessoria internacional</a></li>
+<li><a href="https://portal.ifba.edu.br/coronavirus">Coronavírus</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/memorial">Memória</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/eleicoes">Eleições</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/fale-conosco/formulario">Fale conosco</a></li>
+<li><a href="https://portal.ifba.edu.br/acesso-informacao/pesquisa-publica-sei">Pesquisa Pública SEI</a></li>
+<li><a href="https://eagendastreinamento.cgu.gov.br/">Sistema e-Agendas</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-institucional/orgaos-colegiados">Órgãos colegiados</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-de-apoio/paginas-menu-de-apoio/auditoria-interna-apresentacao">Auditoria interna</a></li>
+<li><a href="http://proap.ifba.edu.br/relatorio/ifba_pmi">Plano de metas</a></li>
+<li><a href="https://portal.ifba.edu.br/banner/banner-home/resultado-preliminar-divulgado/view">Resultado preliminar divulgado</a></li>
+<li><a href="https://portal.ifba.edu.br/banner/censo-ifba-2026/view">Censo IFBA 2026</a></li>
+<li><a href="https://portal.ifba.edu.br/prpgi">Pesquisa</a></li>
+<li><a href="http://portal.ifba.edu.br/proex">extensão</a></li>
+<li><a href="https://proap.ifba.edu.br/relatorio/ifba_pmi">Plano de metas</a></li>
+<li><a href="https://portal.ifba.edu.br/#wrapper">Voltar para o topo</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/instituto">O Instituto</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/organograma/">Organograma</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/quem-e-quem/">Quem é quem</a></li>
+<li><a href="https://portal.ifba.edu.br/institucional/atribuicoes-cargos/">Atribuições e cargos</a></li>
+<li><a href="http://dados.ifba.edu.br/">Dados abertos</a></li>
+<li><a href="https://portal.ifba.edu.br/menu-institucional/doc">Documentos</a></li>
+<li><a href="https://esic.cgu.gov.br/sistema/site/index.aspx">Serviço de Informação ao Cidadão - eSIC</a></li>
+<li><a href="https://portal.ifba.edu.br/proen/departamentos/departamento-de-permanencia-e-assistencia-estudantil/dpae">Assistência estudantil</a></li>
+<li><a href="http://plone.org/">Plone</a></li>
+</ul></details>
+<details><summary>Outros acessos da página original <span>6 links</span></summary><ul><li><a href="https://portal.ifba.edu.br/ensino/nossos-cursos/superior/licenciatura">Cursos de licenciatura</a></li><li><a href="https://play.google.com/store/apps/details?id=br.gov.serpro.sougov">Aplicativo SouGov.br</a></li><li><a href="https://portal.ifba.edu.br/sisu/2026/publicacoes">Publicações SISU 2026</a></li><li><a href="https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTk5">Consulta no e-MEC</a></li><li><a href="https://www.youtube.com/tvifba">TV IFBA no YouTube</a></li><li><a href="https://open.spotify.com/user/tvifba">TV IFBA no Spotify</a></li></ul></details></div></section>
+  </div></main>
+  <footer><div class="container footer-grid"><div><strong class="footer-brand">IFBA</strong><p>Instituto Federal de Educação, Ciência e Tecnologia da Bahia</p><p>Reitoria: Av. Araújo Pinho, 39, Canela<br>Salvador – BA · CEP 40110-150</p></div><div><h2>Institucional</h2><a href="https://portal.ifba.edu.br/acesso-a-informacao/institucional/">O Instituto</a><a href="https://portal.ifba.edu.br/campi/escolhacampus/">Campi</a><a href="https://portal.ifba.edu.br/contatoifba">Contatos</a></div><div><h2>Serviços</h2><a href="https://suap.ifba.edu.br/">SUAP</a><a href="https://sei.ifba.edu.br/">SEI</a><a href="https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTk5">Cadastro do IFBA no e-MEC</a><a href="https://portal.ifba.edu.br/acessoainformacao/transparenciaifba">Transparência</a><a href="https://portal.ifba.edu.br/menu-de-apoio/ouvidoria/ouvidoria">Ouvidoria</a></div></div><div class="container footer-bottom">Protótipo independente · <a href="https://portal.ifba.edu.br/">Acesse o portal oficial do IFBA</a></div></footer>
+</body>
+</html>
